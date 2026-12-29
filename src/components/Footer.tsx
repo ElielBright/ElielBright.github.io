@@ -8,8 +8,8 @@ export default function Footer() {
         </div>
         
         <div style={{ display: 'flex', gap: '1.5rem' }}>
-          <a href="https://linkedin.com/in/eliel-agbeke-7b36282a3/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text-muted)' }}>
-            LinkedIn
+          <a href="https://github.com/ElielBright" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text-muted)' }}>
+            GitHub
           </a>
           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=brighteliel@gmail.com" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text-muted)' }}>
             Email

@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Eliel Kwesi Agbeke - Full-Stack Developer",
   description:
-    "Eliel Kwesi Agbeke — a full-stack developer who builds AI-powered web and mobile products with RAG, LLMs, and agents.",
+    "Eliel Kwesi Agbeke — Ghana-based full-stack developer. Selected client and production work in education, logistics, commerce, APIs, and cloud applications.",
 };
 
 // Set the theme before paint to avoid a flash of the wrong theme.
