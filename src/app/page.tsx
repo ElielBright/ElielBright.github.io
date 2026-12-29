@@ -5,7 +5,7 @@ import type { LucideIcon } from "lucide-react";
 import {
   ArrowRight, Server, Bot, Users, TrendingUp, Mic, Calendar, Eye,
   Box, MessageSquare, Presentation, Book, ShoppingBag, Cake, Settings, Search,
-  Gamepad2, Brain, Monitor, Code2, Truck, GraduationCap, Building2, ClipboardCheck, ExternalLink,
+  Gamepad2, Brain, Monitor, Code2, Truck, GraduationCap, ExternalLink,
 } from "lucide-react";
 
 /* ---------------- Data ---------------- */
@@ -95,22 +95,7 @@ const FEATURED_PROJECTS: Project[] = [
     contribution: "Developed a responsive shopping experience, authentication, and server-side payment verification integration. Private application; no customer records are displayed here.",
     tags: ["Next.js", "React", "Firebase", "Paystack", "PWA"],
   },
-  {
-    title: "Captain Schools",
-    icon: Building2,
-    badge: { label: "Website maintenance", tone: "accent" },
-    desc: "An educational foundation website presenting its school, community impact and events.",
-    contribution: "Prepared website content updates, an event article and accessible image references for handover and deployment.",
-    tags: ["HTML", "CSS", "Responsive Web", "Content"],
-  },
-  {
-    title: "Pharmacy Attendance & Reporting",
-    icon: ClipboardCheck,
-    badge: { label: "Internal operations", tone: "accent" },
-    desc: "An offline-first staff attendance and reporting tool for a pharmacy workplace.",
-    contribution: "Built a QR-based sign-in and sign-out workflow, roster management and reporting with PDF and spreadsheet export.",
-    tags: ["Next.js", "TypeScript", "IndexedDB", "PWA"],
-  },
+
 ];
 
 const PROJECTS: Project[] = [
